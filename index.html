@@ -17,14 +17,27 @@
 <div class="play-layout"><div class="card wheel-wrap"><div class="wheel-frame"><div class="pointer"></div><div class="wheel" id="wheel"><div class="wheel-label"><span>K5,000</span><span>K7,500</span><span>K10,000</span><span>K15,000</span><span>K20,000</span><span>K25,000</span><span>K35,000</span><span>K50,000</span></div></div><div class="hub">PRIDE</div></div><p class="muted small">Every wheel segment is a prize in this demo. Results are simulated, not cash awards.</p></div>
 <div class="card"><h2>Your demo wallet</h2><p class="muted small">Demo points only — no monetary value.</p><h1 id="balance">K0</h1><p id="spinStatus" class="muted">Complete the sponsor question to unlock a free spin.</p><div class="field"><label for="sponsorQuestion">Quick sponsor question: Which colour is in the PrideSpin logo?</label><select id="sponsorQuestion"><option value="">Choose your answer</option><option>Green</option><option>Blue</option><option>Red</option></select></div><label class="small"><input type="checkbox" id="adultCheck"> I confirm I am 18 years or older.</label><p></p><button class="btn gold full" id="spinBtn">SPIN FOR FREE</button><p class="small muted">5 free demo spins per day on this browser. No purchase required.</p></div></div>
 <div class="page-nav"><span></span><button class="btn" data-go="prizes">Next: Prizes →</button></div></section>
-<section class="page" id="prizes"><div class="hero"><h1>Prize breakdown</h1><p>All eight prize levels shown in the demo wheel.</p></div><div class="prize-grid">
+
+<section class="page" id="account"><div class="hero"><h1>Player account</h1><p>Create your PrideSpin account or sign in securely.</p></div>
+<div class="notice"><b>Account setup:</b> This creates a Firebase login account. Demo spins and demo balances remain local to this browser and are not cash prizes or withdrawable funds.</div>
+<div class="grid"><div class="card"><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><button class="btn gold" id="showRegister" type="button">Create account</button><button class="btn" id="showLogin" type="button">Log in</button></div>
+<form id="accountForm"><div id="nameField" class="field"><label for="playerName">Your name</label><input id="playerName" autocomplete="name" maxlength="80" placeholder="Enter your name"></div>
+<div class="field"><label for="playerEmail">Email address</label><input id="playerEmail" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+<div class="field"><label for="playerPassword">Password</label><input id="playerPassword" type="password" autocomplete="new-password" minlength="6" required placeholder="At least 6 characters"></div>
+<label class="small" id="termsField"><input id="termsCheck" type="checkbox"> I agree to the site terms and confirm I am 18 or older.</label>
+<p id="accountMessage" class="small muted" role="status" aria-live="polite">Choose Create account or Log in.</p>
+<button class="btn gold full" id="accountSubmit" type="submit">Create account</button></form>
+<button class="btn full" id="resetPassword" type="button" style="margin-top:10px;background:#e8f4eb;color:#0a5c2e">Reset forgotten password</button></div>
+<div class="card"><h2>Account status</h2><p id="authStatus" class="muted">You are not signed in.</p><button class="btn full" id="signOutBtn" type="button" disabled>Log out</button><p class="small muted">Your password is handled by Firebase Authentication. PrideSpin does not display or store your password.</p></div></div>
+<div class="page-nav"><button class="btn" data-go="play">← Back to Play</button><button class="btn" data-go="how">How it works →</button></div></section>
+\n<section class="page" id="prizes"><div class="hero"><h1>Prize breakdown</h1><p>All eight prize levels shown in the demo wheel.</p></div><div class="prize-grid">
 <div class="prize"><b>K5,000</b><span>35% chance</span></div><div class="prize"><b>K7,500</b><span>20% chance</span></div><div class="prize"><b>K10,000</b><span>15% chance</span></div><div class="prize"><b>K15,000</b><span>12% chance</span></div><div class="prize"><b>K20,000</b><span>8% chance</span></div><div class="prize"><b>K25,000</b><span>5% chance</span></div><div class="prize"><b>K35,000</b><span>3% chance</span></div><div class="prize"><b>K50,000</b><span>2% chance</span></div></div><div class="notice">Probabilities are configured as stated and total 100%. They are demonstration odds only and do not establish that any prize fund exists.</div><div class="page-nav"><button class="btn" data-go="play">← Back</button><button class="btn" data-go="winners">Next: Winners →</button></div></section>
 <section class="page" id="winners"><div class="hero"><h1>Community winners</h1><p>Example names and locations supplied for the design preview.</p></div><div class="notice"><b>Sample data only.</b> These are illustrative entries, not verified winners or evidence of payments. Replace them with consented, verified records before launch.</div><div class="card"><div class="winner"><span><b>Grace P.</b><br><small class="muted">Kapata</small></span><b>K15,000</b></div><div class="winner"><span><b>Daniel B.</b><br><small class="muted">Chipata</small></span><b>K50,000</b></div><div class="winner"><span><b>Mercy Z.</b><br><small class="muted">Mchini</small></span><b>K7,500</b></div><div class="winner"><span><b>Victor M.</b><br><small class="muted">Kasenengwa</small></span><b>K20,000</b></div><div class="winner"><span><b>Memory L.</b><br><small class="muted">Chinjala</small></span><b>K10,000</b></div><div class="winner"><span><b>Francis B.</b><br><small class="muted">Chipata</small></span><b>K5,000</b></div></div><div class="page-nav"><button class="btn" data-go="prizes">← Back</button><button class="btn" data-go="wallet">Next: Wallet →</button></div></section>
 <section class="page" id="wallet"><div class="hero"><h1>Wallet & withdrawals</h1><p>Preview of the planned cash-out experience.</p></div><div class="notice"><b>Cash-out is not enabled.</b> Demo balances cannot be withdrawn. No payment request will be sent to Airtel, MTN, Zamtel or a bank.</div><div class="grid"><div class="card"><h2>Demo balance</h2><h1 id="walletBalance">K0</h1><p class="muted small">Non-cash demo points accumulated from spins.</p><h3>Planned withdrawal methods</h3><ul><li>Airtel Money</li><li>MTN MoMo</li><li>Zamtel Kwacha</li><li>Zanaco bank transfer</li></ul><p><b>Proposed minimum:</b> K5,000 (subject to final approved terms).</p></div><div class="card"><h2>Withdrawal preview</h2><div class="field"><label>Method</label><select disabled><option>Airtel Money</option><option>MTN MoMo</option><option>Zamtel Kwacha</option><option>Zanaco Bank Transfer</option></select></div><div class="field"><label>Mobile number / account</label><input disabled placeholder="Enabled after secure payment setup"></div><button class="btn full" disabled>Withdrawals not available in demo</button><p class="small muted">Invite bonuses and sponsor-funded rewards are not activated in this preview.</p></div></div><div class="page-nav"><button class="btn" data-go="winners">← Back</button><button class="btn" data-go="how">Next: How it works →</button></div></section>
 <section class="page" id="how"><div class="hero"><h1>How PrideSpin works</h1><p>A transparent outline of the intended sponsor-funded model.</p></div><div class="card"><h2>1. Free participation</h2><p>Planned model: adults aged 18+ receive up to five free spins per day. One short sponsor message or question may appear before each spin.</p><h2>2. Sponsor-funded prizes</h2><p>Sponsors would need to contractually fund and deposit prize money before any real prize is advertised. Sponsor messages in this demo do not generate revenue.</p><h2>3. Prize distribution per 1,000 spins</h2><ul class="how-list"><li>K5,000 — 350 wins (35%)</li><li>K7,500 — 200 wins (20%)</li><li>K10,000 — 150 wins (15%)</li><li>K15,000 — 120 wins (12%)</li><li>K20,000 — 80 wins (8%)</li><li>K25,000 — 50 wins (5%)</li><li>K35,000 — 30 wins (3%)</li><li>K50,000 — 20 wins (2%)</li></ul><h2>4. Verification and payment</h2><p>In a production launch, each result must be recorded on a secure server, identity and eligibility checked, and payment made through an approved provider under published terms. A proposed 24-hour processing target must not be promised until operationally supported.</p><h2>5. Fair-use rules</h2><ul><li>One verified person, one account.</li><li>Maximum five spins per day.</li><li>18+ only.</li><li>Clear privacy, complaints and prize terms.</li><li>Auditable odds and funded prize reserves.</li></ul></div><div class="notice">Important planning note: 1,000 spins at these odds would create an expected prize liability of K11,450,000 (before operating costs). The funding model must be validated with sponsors and professional advice before real-money launch. This demo does not offer gambling or real cash prizes.</div><div class="page-nav"><button class="btn" data-go="wallet">← Back</button><button class="btn" data-go="play">Back to Play ↗</button></div></section>
 </main>
 <footer class="footer">PRIDESPIN - BIG WIN - Win K5,000 - K50,000 Every Spin • No Losing • Chipata, Zambia • +260 77 1319147 • 18+ Only.<br>Sponsors pay prizes. No gambling. Play responsibly.<br><b>DEMO PREVIEW — no real cash prizes or withdrawals.</b></footer>
-<div class="drawer-backdrop" id="backdrop"><aside class="drawer"><button class="close" id="closeBtn">×</button><h2>PRIDESPIN MENU</h2><div class="nav"><button data-go="play" class="active">🎡 Play</button><button data-go="prizes">🏆 Prizes</button><button data-go="winners">⭐ Winners</button><button data-go="wallet">💰 Wallet & Withdraw</button><button data-go="how">ℹ️ How Big Win Works</button></div></aside></div>
+<div class="drawer-backdrop" id="backdrop"><aside class="drawer"><button class="close" id="closeBtn">×</button><h2>PRIDESPIN MENU</h2><div class="nav"><button data-go="play" class="active">🎡 Play</button><button data-go="account">👤 Player account</button><button data-go="prizes">🏆 Prizes</button><button data-go="winners">⭐ Winners</button><button data-go="wallet">💰 Wallet & Withdraw</button><button data-go="how">ℹ️ How Big Win Works</button></div></aside></div>
 <div class="modal" id="winModal"><div class="modal-box"><div style="font-size:42px">🎉</div><h2>You landed on</h2><h1 id="wonAmount" style="color:#0a5c2e">K5,000</h1><p>Demo result only — not a real cash prize or payable balance.</p><button class="btn full" id="modalClose">Continue</button></div></div>
 <script>
 const prizeList=[{amount:5000,weight:35},{amount:7500,weight:20},{amount:10000,weight:15},{amount:15000,weight:12},{amount:20000,weight:8},{amount:25000,weight:5},{amount:35000,weight:3},{amount:50000,weight:2}];
@@ -39,4 +52,92 @@ function weightedPrize(){let r=Math.random()*100;for(const p of prizeList){r-=p.
 $('spinBtn').onclick=()=>{if(busy)return;if(state.spins>=5){$('spinStatus').textContent='You have used all five demo spins for today. Come back tomorrow.';return}if(!$('adultCheck').checked){$('spinStatus').textContent='Please confirm that you are 18 or older.';return}if($('sponsorQuestion').value!=='Green'){$('spinStatus').textContent='Please answer the sponsor question correctly (Green) to continue.';return}
 busy=true;$('spinBtn').disabled=true;$('spinStatus').textContent='Wheel spinning…';let prize=weightedPrize();let index=prizeList.findIndex(p=>p.amount===prize);let centers=[63,162,225,273.6,309.6,333,347.4,356.4];let target=(360-centers[index]+360)%360;let current=rotation%360;let delta=(target-current+360)%360;rotation+=360*5+delta;$('wheel').style.transform='rotate('+rotation+'deg)';setTimeout(()=>{state.spins++;state.balance+=prize;save();$('wonAmount').textContent='K'+prize.toLocaleString('en-ZM');$('winModal').classList.add('open');$('spinStatus').textContent='Spin complete. Demo result recorded on this browser.';busy=false;$('spinBtn').disabled=false;$('sponsorQuestion').value='';},4100)};
 $('modalClose').onclick=()=>$('winModal').classList.remove('open');save();
-</script></body></html>
+</script>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, sendPasswordResetEmail, updateProfile, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAsm76gT8F3DCvpNpKAXZIW47rjTNHHNxU",
+  authDomain: "pride-spin.firebaseapp.com",
+  projectId: "pride-spin",
+  storageBucket: "pride-spin.firebasestorage.app",
+  messagingSenderId: "607504557296",
+  appId: "1:607504557296:web:24786a60ca366533c10e35",
+  measurementId: "G-W053WWKW7E"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+let accountMode = "register";
+const form = document.getElementById("accountForm");
+const msg = document.getElementById("accountMessage");
+const nameField = document.getElementById("nameField");
+const termsField = document.getElementById("termsField");
+const submit = document.getElementById("accountSubmit");
+function message(text, error=false) { msg.textContent = text; msg.style.color = error ? "#b42318" : "#0a5c2e"; }
+function setMode(mode) {
+  accountMode = mode;
+  const registering = mode === "register";
+  nameField.hidden = !registering;
+  termsField.hidden = !registering;
+  document.getElementById("playerPassword").autocomplete = registering ? "new-password" : "current-password";
+  submit.textContent = registering ? "Create account" : "Log in";
+  document.getElementById("showRegister").classList.toggle("gold", registering);
+  document.getElementById("showLogin").classList.toggle("gold", !registering);
+  message(registering ? "Enter your details to create an account." : "Enter your email and password to log in.");
+}
+document.getElementById("showRegister").addEventListener("click",()=>setMode("register"));
+document.getElementById("showLogin").addEventListener("click",()=>setMode("login"));
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const email = document.getElementById("playerEmail").value.trim();
+  const password = document.getElementById("playerPassword").value;
+  submit.disabled = true;
+  try {
+    if (accountMode === "register") {
+      const name = document.getElementById("playerName").value.trim();
+      if (!name) throw new Error("Please enter your name.");
+      if (!document.getElementById("termsCheck").checked) throw new Error("Please confirm you are 18 or older and accept the site terms.");
+      const credential = await createUserWithEmailAndPassword(auth, email, password);
+      await updateProfile(credential.user, { displayName: name });
+      message("Account created successfully. You are now signed in.");
+    } else {
+      await signInWithEmailAndPassword(auth, email, password);
+      message("You are now signed in.");
+    }
+  } catch (error) {
+    const friendly = {
+      "auth/email-already-in-use":"An account already exists with this email. Please log in.",
+      "auth/invalid-email":"Please enter a valid email address.",
+      "auth/weak-password":"Your password must contain at least 6 characters.",
+      "auth/invalid-credential":"Email or password is incorrect.",
+      "auth/network-request-failed":"Network error. Check your internet connection and try again.",
+      "auth/too-many-requests":"Too many attempts. Please wait and try again."
+    };
+    message(friendly[error.code] || error.message || "Unable to complete this request. Please try again.", true);
+  } finally { submit.disabled = false; }
+});
+document.getElementById("resetPassword").addEventListener("click", async () => {
+  const email = document.getElementById("playerEmail").value.trim();
+  if (!email) { message("Enter your email address first, then tap reset password.", true); return; }
+  try { await sendPasswordResetEmail(auth, email); message("Password reset email sent. Check your inbox and spam folder."); }
+  catch (error) { message(error.code === "auth/user-not-found" ? "No account was found for that email." : "Could not send the reset email. Check the address and try again.", true); }
+});
+document.getElementById("signOutBtn").addEventListener("click", async () => {
+  try { await signOut(auth); message("You have logged out."); }
+  catch { message("Could not log out. Please try again.", true); }
+});
+onAuthStateChanged(auth, user => {
+  const status = document.getElementById("authStatus");
+  const logout = document.getElementById("signOutBtn");
+  if (user) {
+    status.textContent = "Signed in as " + (user.displayName || user.email) + " (" + user.email + ").";
+    logout.disabled = false;
+  } else {
+    status.textContent = "You are not signed in.";
+    logout.disabled = true;
+  }
+});
+setMode("register");
+</script>
+\n</body></html>
