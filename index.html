@@ -134,10 +134,14 @@ onAuthStateChanged(auth, user => {
   const logout = document.getElementById("signOutBtn");
   if (user) {
     status.textContent = "Signed in as " + (user.displayName || user.email) + " (" + user.email + ").";
+    document.getElementById("dashboardWelcome").textContent = "Welcome, " + (user.displayName || "PrideSpin player") + "!";
+    document.getElementById("dashboardEmail").textContent = user.email || "";
     logout.disabled = false;
+    go("dashboard");
   } else {
     status.textContent = "You are not signed in.";
     logout.disabled = true;
+    if (document.querySelector(".page.active")?.id === "dashboard") go("account");
   }
 });
 setMode("register");
